@@ -1,0 +1,43 @@
+# Local design & working notes (kept out of git)
+/notes/
+
+# OS files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# Go build artifacts & test outputs
+/ape
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Local runtime state, memory & traces
+/data/
+/traces/
+memory.json
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
